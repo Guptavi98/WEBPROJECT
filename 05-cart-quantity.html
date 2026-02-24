@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>variable </title>
+</head>
+<body> 
+<button onclick="console.log(`card quantity:${cardQuantity}`);">show Quantity</button>
+
+
+              
+<button onclick="cardQuantity = cardQuantity + 1;console.log(`card quantity:${cardQuantity}`);"
+>Add to card </button>
+<button onclick="cardQuantity = cardQuantity + 2;
+ console.log(`card quantity:${cardQuantity}`);"
+ >+2</button>                
+<button onclick="cardQuantity = cardQuantity + 3;console.log(`card quantity:${cardQuantity}`);"
+
+>
+  
+  +3</button>
+<button onclick="cardQuantity =  0;
+console.log('card was Reset ');
+console.log(`card quantity:${cardQuantity}`);">Reset card</button>
+   
+<script>
+    let cardQuantity = 0;
+</script>  
+</body>
+</html>       
+
